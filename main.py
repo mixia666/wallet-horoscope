@@ -8,9 +8,9 @@ Funny first, painfully true second.
 import os
 import sys
 
-# 19 words, 20 words or fewer. 93 characters.
+# 19 words, 20 words or fewer. 95 characters.
 HOROSCOPE = (
-    "Next week, a coin you forgot moons, the one you love dumps, "
+    "Next week, the coin you forgot moons, the one you love dumps, "
     "and you buy the dip twice anyway."
 )
 
